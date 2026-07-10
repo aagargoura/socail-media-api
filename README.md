@@ -54,8 +54,16 @@ uvicorn smapi.main:app --reload
 ```
 
 * **API Endpoint:** [http://127.0.0.1:8000](http://127.0.0.1:8000)
-* **Interactive Open-API Docs (Swagger UI):** [http://127.0.0](http://127.0.0)
-* **Alternative Interactive Docs (ReDoc):** [http://127.0.0](http://127.0.0)
+
+## API Testing with Insomnia
+
+This project uses **Insomnia**, a lightweight, fast, and privacy-focused desktop client, to build, test, and debug our HTTP API endpoints. 
+
+### How to use Insomnia with this project:
+1. **Download**: Install the desktop client from the [Official Insomnia Website](https://insomnia.rest).
+2. **Import Collection**: Import the provided environment JSON file (if available in this repository) to load pre-configured endpoints.
+3. **Set Environment**: Select your active environment (e.g., `Development` or `Production`) from the top-left dropdown.
+4. **Send Requests**: Choose your target HTTP method (GET, POST, PUT, DELETE), configure any required request bodies or headers, and click **Send**.
 
 ## DevOps & CI/CD Considerations
 
