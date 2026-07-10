@@ -12,7 +12,8 @@ socail-media-api/
 │   └── main.py          # FastAPI application entry point
 ├── .gitignore           # Git ignore patterns for Python/macOS
 ├── README.md            # Project documentation
-└── requirements.txt     # Locked project dependencies
+├── requirements-dev.txt # Development tools (Ruff linter & formatter)
+└── requirements.txt     # Core application production dependencies
 ```
 
 ## Getting Started
