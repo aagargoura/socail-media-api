@@ -26,7 +26,7 @@ socail-media-api/
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
+   git clone git@github.com:aagargoura/socail-media-api.git
    cd socail-media-api
    ```
 
@@ -69,3 +69,30 @@ This project uses **Insomnia**, a lightweight, fast, and privacy-focused desktop
 
 * **Dependency Management:** Always freeze your project packages using `pip freeze > requirements.txt` before pushing shifts upstream.
 * **Environment Variables:** Maintain localized secret profiles in an uncommitted `.env` file at the root layout.
+
+## 🧹 Code Quality with Ruff
+
+This project uses **Ruff** as its unified Python linter and code formatter to maintain a consistent style and automatically fix code issues.
+
+### 1. Local Installation
+The tool is tracked as a development dependency. To install it, make sure your virtual environment is active and run:
+```bash
+pip install -r requirements-dev.txt
+```
+
+### 2. VS Code Integration
+To enable auto-formatting and automatic import sorting every time you save a file, ensure you have the official **Ruff** VS Code extension installed and add the following block to your `.vscode/settings.json`:
+
+```json
+{
+    "[python]": {
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "explicit",
+            "source.fixAll": "explicit"
+        }
+    },
+    "editor.formatOnSave": true,
+    "ruff.format.preview": true,
+    "editor.defaultFormatter": "charliermarsh.ruff"
+}
+```
