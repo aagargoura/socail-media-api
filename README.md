@@ -6,14 +6,18 @@ A high-performance, asynchronous REST API built with Python 3.14 and FastAPI to 
 
 ```text
 socail-media-api/
-├── .venv/               # Isolated Python 3.14 virtual environment
-├── smapi/               # Main source code directory
+├── .venv/                  # Isolated Python 3.14 virtual environment
+├── smapi/                  # Main source code directory
+│   ├── models/             # Pydantic data schemas/models
+│   │   └── post.py         # Post data shapes (UserPostIn, UserPost)
 │   ├── __init__.py
-│   └── main.py          # FastAPI application entry point
-├── .gitignore           # Git ignore patterns for Python/macOS
-├── README.md            # Project documentation
-├── requirements-dev.txt # Development tools (Ruff linter & formatter)
-└── requirements.txt     # Core application production dependencies
+│   └── main.py             # FastAPI application entry point
+├── .gitignore              # Git ignore patterns for Python/macOS
+├── DEVELOPMENT.md          # Internal developer standards guide
+├── pyproject.toml          # Centralized Python tool configuration (Ruff)
+├── README.md               # Main project overview documentation
+├── requirements-dev.txt    # Development tools (Ruff linter & formatter)
+└── requirements.txt        # Core application production dependencies
 ```
 
 ## Getting Started
