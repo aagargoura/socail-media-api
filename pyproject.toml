@@ -1,0 +1,17 @@
+[project]
+name = "socail-media-api"
+version = "0.1.0"
+description = "A FastAPI backend for a social media application"
+requires-python = ">=3.12"
+
+[tool.ruff]
+# Target version matches your project environment runtime
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+# Enable standard errors (E), Pyflakes (F), import sorting (I), and design bug checks (B)
+select = ["E", "F", "I", "B"]
+
+# Let line length rules slide when dealing with long database models or FastAPI routes
+ignore = ["E501"]
